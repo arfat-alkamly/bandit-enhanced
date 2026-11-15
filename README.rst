@@ -1,3 +1,8 @@
+﻿====================================================================
+Bandit Enhanced Edition — Extended by Arfat Alkamly (arfat-alkamly)
+Based on official PyCQA/bandit (https://github.com/PyCQA/bandit)
+Licensed under Apache License 2.0 — All original rights preserved.
+====================================================================
 .. image:: https://raw.githubusercontent.com/pycqa/bandit/main/logo/logotype-sm.png
     :alt: Bandit
 
@@ -143,3 +148,4 @@ The development of Bandit is made possible by the following sponsors:
           :width: 88
 
 If you also ❤️ Bandit, please consider sponsoring.
+
